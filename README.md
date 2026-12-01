@@ -51,6 +51,8 @@ An IoT-enabled **Water Dam Monitoring & Spillway Gate Control System** built on 
 | **16x2 I2C LCD** | `SDA / SCL` | `GPIO 21` / `GPIO 22` | Standard ESP32 I2C bus |
 | **GSM Module** | `TXD / RXD` | `GPIO 16 (RX2)` / `GPIO 17 (TX2)` | Cross-wired (GSM TX → ESP32 RX2, GSM RX → ESP32 TX2) |
 
+<img width="945" height="593" alt="Circuit Diagram" src="https://github.com/user-attachments/assets/72057a7c-1005-48e7-932f-ff65d41bb89a" />
+
 ---
 
 ## Dual-Sensor Safety Interlock Logic
@@ -126,7 +128,7 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 <img width="1365" height="768" alt="1" src="https://github.com/user-attachments/assets/7e5b6790-1b12-4acf-8b7b-0eb6e5b851d4" />
 
-<img width="945" height="593" alt="Circuit Diagram" src="https://github.com/user-attachments/assets/72057a7c-1005-48e7-932f-ff65d41bb89a" />
+
 
 
 
